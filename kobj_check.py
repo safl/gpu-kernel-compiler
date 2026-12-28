@@ -30,7 +30,7 @@ EM_CUDA = 190
 EM_INTELGT = 205
 
 # EF_AMDGPU_MACH_* in the low byte of e_flags (llvm/BinaryFormat/ELF.h)
-AMDGPU_MACH = {0x2C: "gfx900", 0x35: "gfx1012", 0x46: "gfx1101"}
+AMDGPU_MACH = {0x2C: "gfx900", 0x35: "gfx1012", 0x46: "gfx1101", 0x49: "gfx1250"}
 
 # PRODUCT_FAMILY values in the zebin's INTELGT_NOTE_PRODUCT_FAMILY (igfxfmid.h)
 INTELGT_PRODUCT = {1270: "dg2"}

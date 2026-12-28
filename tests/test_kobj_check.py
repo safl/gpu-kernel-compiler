@@ -54,7 +54,13 @@ def test_cubin(flags, abiversion, want):
 
 @pytest.mark.parametrize(
     ("flags", "want"),
-    [(0x12C, "gfx900"), (0x135, "gfx1012"), (0x46, "gfx1101"), (0x2F, "amdgpu-mach-0x2f")],
+    [
+        (0x12C, "gfx900"),
+        (0x135, "gfx1012"),
+        (0x46, "gfx1101"),
+        (0x449, "gfx1250"),
+        (0x2F, "amdgpu-mach-0x2f"),
+    ],
 )
 def test_amd_code_object(flags, want):
     assert kobj_check.identify(_elf(kobj_check.EM_AMDGPU, flags, 4)) == want

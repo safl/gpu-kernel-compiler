@@ -31,6 +31,7 @@ ghcr.io/safl/gpu-kernel-compiler:1
 | `gfx900`  | AMD Vega 10         | ROCm's clang and device libraries         | AMD code object |
 | `gfx1012` | AMD Navi 14         | ROCm's clang and device libraries         | AMD code object |
 | `gfx1101` | AMD Navi 32         | ROCm's clang and device libraries         | AMD code object |
+| `gfx1250` | AMD Instinct MI455X | ROCm's clang and device libraries         | AMD code object |
 | `dg2`     | Intel Arc A-series  | Intel's `ocloc` and IGC                   | zebin           |
 | `emu`     | PoCL's CPU device   | LLVM clang 22's SPIR-V backend            | SPIR-V 1.2      |
 
