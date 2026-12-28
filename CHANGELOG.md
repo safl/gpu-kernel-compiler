@@ -11,6 +11,11 @@ section named for the version, `## X.Y.Z`. The versions follow
 [Semantic Versioning](https://semver.org), as the README's Versioning section
 says what that means here. `main` between releases is a preview of the next.
 
+## 1.2.0
+
+* target `gfx1250`, AMD Instinct MI455X, built by the same ROCm toolchain as
+  `gfx900`, `gfx1012` and `gfx1101`.
+
 ## 1.1.0
 
 * target `sm_90`, NVIDIA Hopper, built by the same NVIDIA toolchain as
